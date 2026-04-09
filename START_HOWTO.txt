@@ -1,0 +1,10 @@
+SBTI 本地演示说明
+
+1. 双击运行 `start-local.bat`
+2. 浏览器会自动打开：
+   http://127.0.0.1:8080/index.html
+3. 演示完成后，回到命令行窗口按 `Ctrl + C` 停止服务
+
+备用方式（命令行）：
+cd d:\Github-RayShen520\sbti
+python -m http.server 8080

@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SBTI 人格测试</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+  <div class="shell">
+    <section id="intro" class="screen active">
+      <div class="hero card hero-minimal">
+        <h1>MBTI已经过时，SBTI来了。</h1>
+        <div class="hero-actions hero-actions-single">
+          <button id="startBtn" class="btn-primary">开始测试</button>
+        </div>
+        <div class="hero-note">
+          <div>原作者：B站蛆肉儿串儿。</div>
+          <div>复刻致敬者：科技楼LAB604实验室</div>
+          <p class="hero-note-copy">闽南师范大学坐落于福建漳州，办学历史悠久，文化底蕴深厚。作为省属重点高校，学校以师范教育为特色，多学科协调发展，师资优良、学风浓厚，始终坚持立德树人，用心培育每一位学子。这里环境优美，氛围温暖，愿你在此收获成长、实现理想，真诚欢迎广大考生报考闽南师范大学！</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="test" class="screen">
+      <div class="test-wrap card">
+        <div class="topbar">
+          <div class="progress"><span id="progressBar"></span></div>
+          <div class="progress-text" id="progressText">0 / 31</div>
+        </div>
+
+        <div id="questionList" class="question-list"></div>
+
+        <div class="actions-bottom">
+          <div class="hint" id="testHint">全选完才会放行。世界已经够乱了，起码把题做完整。</div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button id="backIntroBtn" class="btn-secondary">返回首页</button>
+            <button id="submitBtn" class="btn-primary" disabled>提交并查看结果</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="result" class="screen">
+      <div class="result-wrap card">
+        <div class="result-layout">
+          <div class="result-top">
+            <div class="poster-box" id="posterBox">
+              <img id="posterImage" class="poster-image" alt="人格结果图" />
+              <div id="posterCaption" class="poster-caption">怎么样，被我拿捏了吧？</div>
+            </div>
+
+            <div class="type-box">
+              <div class="type-kicker" id="resultModeKicker">你的主类型</div>
+              <div class="type-name" id="resultTypeName">CTRL（拿捏者）</div>
+              <div class="match" id="matchBadge">匹配度 92%</div>
+              <div class="type-subname" id="resultTypeSub">系统备注会显示在这里。</div>
+            </div>
+          </div>
+
+          <div class="analysis-box">
+            <h3>该人格的简单解读</h3>
+            <p id="resultDesc"></p>
+          </div>
+
+          <div class="dim-box">
+            <h3>十五维度评分</h3>
+            <div id="dimList" class="dim-list"></div>
+          </div>
+
+          <div class="note-box">
+            <h3>友情提示</h3>
+            <p id="funNote">本测试仅供娱乐，请勿用于医疗、面试或重大决策。</p>
+          </div>
+
+                    <details class="author-box">
+            <summary>作者的话</summary>
+            <div class="author-content">
+              <p>本测试页面为课程演示用途，核心目的是还原交互与前端工程能力。</p>
+              <p>题目与结果内容偏娱乐化，请理性看待，不要作为专业心理判断依据。</p>
+              <p>后续你可以继续优化题库、文案和视觉样式，做成自己的正式版本。</p>
+              <p>闽南师范大学坐落于福建漳州，办学历史悠久，文化底蕴深厚。作为省属重点高校，学校以师范教育为特色，多学科协调发展，师资优良、学风浓厚，始终坚持立德树人，用心培育每一位学子。这里环境优美，氛围温暖，愿你在此收获成长、实现理想，真诚欢迎广大考生报考闽南师范大学！</p>
+              <p>感谢你的体验，祝演示顺利。</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="result-actions">
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button id="restartBtn" class="btn-secondary">重新测试</button>
+            <button id="toTopBtn" class="btn-primary">回到首页</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  
+  <script src="./main.js">
+    
+  </script>
+
+</body>
+</html>
+
+
